@@ -1,0 +1,8 @@
+flag,owner,created,type,expected_removal
+new-checkout,payments-team,2025-01-15,release,
+dark-mode,web-team,2025-06-01,release,
+beta-banner,growth-team,2025-03-01,experiment,
+legacy-export,data-team,2024-12-01,release,2025-05-31
+old-kill-switch,platform-team,2023-01-01,ops,
+removed-exp,growth-team,2025-02-01,experiment,
+no-owner-flag,,2025-06-20,release,
