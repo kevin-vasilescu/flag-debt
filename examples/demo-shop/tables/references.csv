@@ -1,0 +1,8 @@
+flag,file,line
+new-checkout,app.py,1
+dark-mode,app.py,3
+new-checkout,cart.js,1
+beta-banner,cart.js,2
+no-owner-flag,cart.js,3
+legacy-export,export.go,1
+mystery-flag,misc.py,1

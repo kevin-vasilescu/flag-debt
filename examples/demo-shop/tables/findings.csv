@@ -1,0 +1,8 @@
+severity,rule,flag,message
+error,OVERDUE,legacy-export,30 days overdue for removal
+warning,NO_OWNER,no-owner-flag,no owner in registry
+warning,ORPHAN_FLAG,mystery-flag,used in code but not in registry
+warning,STALE,beta-banner,age 121 days exceeds limit 60
+warning,STALE,new-checkout,age 166 days exceeds limit 90
+info,UNUSED_REGISTRY,old-kill-switch,registered but not referenced
+info,UNUSED_REGISTRY,removed-exp,registered but not referenced

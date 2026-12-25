@@ -1,0 +1,28 @@
+name: flag-debt
+description: Scan source code for feature-flag debt against a flag registry.
+inputs:
+  path:
+    description: Directory to scan.
+    default: "."
+  registry:
+    description: Path to the flags.csv registry.
+    default: flags.csv
+  fail-on:
+    description: Fail when a finding at or above this severity exists (error, warning, none).
+    default: none
+  as-of:
+    description: Date as YYYY-MM-DD. Empty means today.
+    default: ""
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v5
+      with:
+        python-version: "3.12"
+    - run: python -m pip install "${{ github.action_path }}"
+      shell: bash
+    - run: |
+        args=(scan "${{ inputs.path }}" --registry "${{ inputs.registry }}" --fail-on "${{ inputs.fail-on }}")
+        if [ -n "${{ inputs.as-of }}" ]; then args+=(--as-of "${{ inputs.as-of }}"); fi
+        flagdebt "${args[@]}"
+      shell: bash
